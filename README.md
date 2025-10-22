@@ -56,7 +56,7 @@ This makes the language closer to neural network thinking than human syntax.
 
 Logical expression:
 ```lmc
-if x>5: y=x*2 else y=0
+y=x>5?x*2:0
 ```
 which in LemmaCode semantics expresses:
 > "If x is greater than five, then y doubles, otherwise it becomes zero."
@@ -104,7 +104,7 @@ LemmaCode was designed with **token economics** in mind:
 |--------|----------------------|-----------|---------|
 | **Syntax** | `function`, `const`, `let`, `var` | `fn`, `=` | 60-80% |
 | **Operators** | `=>`, `()`, `{}`, `[]` | `→`, `[]`, `{}` | 40-50% |
-| **Context** | `namespace`, `scope`, `this` | `@[...]` | 70-85% |
+| **Context** | `namespace`, `scope`, `this` | `@name` | 70-85% |
 | **Conditions** | `if-else`, `switch-case` | `?`, `→` | 50-70% |
 
 ### Benefits for LLMs
@@ -255,7 +255,7 @@ The language is created for efficient interaction between **AI, humans, and mach
 | **Lemma** | minimal unit of meaning or operation | `x>5`, `y=x*2` |
 | **Connector** | logical relationship between lemmas | `if`, `when`, `then`, `else` |
 | **Flow** | sequence of lemmas forming reasoning or program | `A→B→C` |
-| **Context** | scope of lemmas (local, global, neural) | `@[...]` |
+| **Context** | scope of lemmas (local, global, neural) | `@name` |
 | **Signature** | description of lemma or function structure | `fn(a,b): a+b` |
 
 ---
@@ -284,7 +284,7 @@ z=sqrt(y)
 
 ### Conditions
 ```lmc
-if x>5: y=x*2 else y=0
+y=x>5?x*2:0
 ```
 Alternative form:
 ```lmc
@@ -394,7 +394,7 @@ nums→map(x→x*2)→sum
 
 ### Context Definition
 ```lmc
-@[session] [
+@session [
   user="Bob"
   active=true
 ]
@@ -402,19 +402,19 @@ nums→map(x→x*2)→sum
 
 ### Context Usage
 ```lmc
-@[session].user
+@session.user
 ```
 
 ### Compact Contexts
 ```lmc
-@[session][user="Bob",active=true]
-@[app][theme="dark",lang="ru"]
+@session[user="Bob",active=true]
+@app[theme="dark",lang="ru"]
 ```
 
 ### Nested Contexts
 ```lmc
-@[app] [
-  @[ui] [
+@app [
+  @ui [
     theme="dark"
   ]
 ]
@@ -459,7 +459,7 @@ rep(3,log("Hi"))
 | `fn` | lemma-function definition | function |
 | `macro` | generalized lemma | macro / template |
 | `[]` | array | array |
-| `@[...]` | context | block / scope |
+| `@name` | context | block / scope |
 | `{}` | structure / object | dict / struct |
 
 ---
@@ -467,7 +467,7 @@ rep(3,log("Hi"))
 ## ⚙️ 11. Complete Program Example
 
 ```lmc
-@[app] [
+@app [
   users=load("users.json")
   active=users→filter(u→u.active)
   stats={count:active.len, names:active→map(u→u.name)}
@@ -611,6 +611,156 @@ LemmaCode easily translates to and from other languages:
 | **Composable Logic** | all constructs can combine into flows |
 | **Transparent Context** | data and environment are not hidden — they are part of meaning |
 | **Energy Awareness** | language is designed with reasoning energy efficiency in mind |
+
+---
+
+## ⚖️ 15. Syntax Requirements and Consistency Rules
+
+### Core Principle: One Way to Do It
+
+LemmaCode follows the **"One Way to Do It"** principle — there should be exactly one canonical way to express each concept. This eliminates ambiguity and reduces cognitive load for both humans and LLMs.
+
+### Syntax Uniformity Requirements
+
+#### 1. **No Alternative Forms**
+Every construct has exactly one canonical syntax:
+
+```lmc
+# ✅ CORRECT - Single canonical form
+y=x>5?x*2:0
+
+# ❌ FORBIDDEN - Alternative forms
+if x>5: y=x*2 else y=0  # Use ternary operator
+y = x>5 ? x*2 : 0       # Use compact form
+```
+
+#### 2. **Consistent Spacing Rules**
+- **No spaces around operators**: `x+y`, `a*b`, `c>d`
+- **No spaces in function calls**: `fn(a,b)`, `map(x→x*2)`
+- **No spaces in ternary**: `condition?true:false`
+- **No spaces in flows**: `A→B→C`
+
+```lmc
+# ✅ CORRECT
+result=users→filter(u→u.active)→map(u→u.name)
+x>0?do("positive"):do("negative")
+
+# ❌ FORBIDDEN
+result = users → filter(u → u.active) → map(u → u.name)
+x > 0 ? do("positive") : do("negative")
+```
+
+#### 3. **Unified Context Syntax**
+Only one context syntax is allowed:
+
+```lmc
+# ✅ CORRECT - Single canonical form
+@session[user="Bob",active=true]
+
+# ❌ FORBIDDEN - Alternative forms
+@[session][user="Bob",active=true]  # Extra brackets
+@session [user="Bob",active=true]  # Extra space
+```
+
+#### 4. **Consistent Function Definitions**
+All functions use the same syntax pattern:
+
+```lmc
+# ✅ CORRECT
+fn name(params): expression
+fn add(a,b): a+b
+fn max(arr): arr→reduce((a,b)→a>b?a:b)
+
+# ❌ FORBIDDEN
+fn name(params) { expression }  # Different syntax
+function name(params): expression  # Different keyword
+```
+
+#### 5. **Unified Flow Syntax**
+All flows use the same arrow operator:
+
+```lmc
+# ✅ CORRECT
+data→filter(x→x>0)→map(x→x*2)→sum
+
+# ❌ FORBIDDEN
+data.filter(x→x>0).map(x→x*2).sum  # Different operator
+data |> filter(x→x>0) |> map(x→x*2) |> sum  # Different operator
+```
+
+### Consistency Enforcement Rules
+
+#### 1. **Parser Strictness**
+- The parser must reject any non-canonical syntax
+- No automatic conversion between alternative forms
+- Clear error messages for non-standard syntax
+
+#### 2. **Code Generation**
+- All transpilers must generate canonical syntax only
+- No generation of alternative forms
+- Consistent output regardless of input language
+
+#### 3. **Documentation Standards**
+- Only canonical syntax in examples
+- No mention of alternative forms
+- Clear "One Way" principle in all documentation
+
+### Benefits of Syntax Uniformity
+
+#### 1. **Reduced Cognitive Load**
+- No need to choose between alternatives
+- Faster code reading and writing
+- Consistent mental model
+
+#### 2. **Better LLM Performance**
+- No ambiguity in token interpretation
+- More predictable code generation
+- Reduced reasoning overhead
+
+#### 3. **Improved Maintainability**
+- Easier code reviews
+- Consistent codebase style
+- Reduced refactoring complexity
+
+#### 4. **Enhanced Tooling**
+- Simpler parser implementation
+- More reliable transpilation
+- Better IDE support
+
+### Migration Strategy
+
+For existing code with alternative forms:
+
+1. **Identify non-canonical syntax**
+2. **Convert to canonical form**
+3. **Validate with strict parser**
+4. **Update documentation**
+
+```lmc
+# Migration example
+# OLD (forbidden)
+y=x>5?x*2:0
+
+# NEW (canonical)
+y=x>5?x*2:0
+```
+
+### Quality Assurance
+
+#### 1. **Automated Checks**
+- Syntax validator for canonical forms only
+- CI/CD pipeline rejects non-canonical code
+- Linter enforces consistency rules
+
+#### 2. **Code Review Guidelines**
+- Reject any alternative syntax
+- Ensure canonical form compliance
+- Maintain consistency across codebase
+
+#### 3. **Training Requirements**
+- All developers must learn canonical syntax only
+- No training on alternative forms
+- Consistent coding standards
 
 ---
 
