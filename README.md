@@ -1,214 +1,214 @@
-# LemmaCode — язык смыслов и вычислений
+# LemmaCode — Language of Meaning and Computation
 
-## 💠 Кредо
+## 💠 Credo
 
-> “Каждая программа — это мысль. Каждая мысль — это лемма.
-> LemmaCode — язык, в котором смысл становится кодом.”
-
----
-
-## 🧠 Философия LemmaCode
-
-Современные языки программирования созданы для людей.
-Они описывают **инструкции**, а не **мысли**.
-В мире, где искусственный интеллект начинает мыслить и действовать,
-нужен язык, который соединяет **смысл, действие и вычисление**.
-
-**LemmaCode** — это язык смыслового программирования.
-Он оперирует не строками символов, а **единицами смысла (леммами)**.
-Каждая лемма — это выражение идеи, которое может быть выполнено машиной.
+> "Every program is a thought. Every thought is a lemma.
+> LemmaCode — the language where meaning becomes code."
 
 ---
 
-## ⚖️ Основные принципы LemmaCode
+## 🧠 Philosophy of LemmaCode
 
-### 1. **Минимум формы, максимум смысла**
-LemmaCode стремится к токен-эффективности:
-один токен = одна семантическая операция.
-Избыточность синтаксиса заменяется смысловой плотностью.
+Modern programming languages are created for humans.
+They describe **instructions**, not **thoughts**.
+In a world where artificial intelligence begins to think and act,
+we need a language that connects **meaning, action, and computation**.
 
-### 2. **Осмысляемость машиной и человеком**
-Код читается как предложение, а не как инструкция.
-Каждая операция понятна ИИ и человеку без лишних слоёв парсинга.
-
-### 3. **Двунаправленная трансляция**
-LemmaCode может быть:
-- скомпилирован в машинный байткод,
-- транслирован в человеческие языки (JS, Python, Rust),
-- интерпретирован LLM напрямую.
-
-### 4. **Семантическая обратимость**
-Любая конструкция может быть восстановлена из леммы без потери смысла при соблюдении нормализации синтаксиса (единообразные комментарии, явные маркеры контекста).
-Это делает возможным двунаправленное взаимодействие: **код ↔ рассуждение**.
-
-### 5. **Экономия токенов и энергии**
-Каждая инструкция в LemmaCode выражает максимум логики.
-Меньше токенов → меньше затрат на хранение, обучение и инференс.
-
-### 6. **Логика как поток**
-LemmaCode мыслит в виде **потока рассуждений (lemma flow)**,
-а не линейной последовательности строк.
-Так язык ближе к мышлению нейросетей, чем к синтаксису людей.
+**LemmaCode** is a semantic programming language.
+It operates not with character strings, but with **units of meaning (lemmas)**.
+Every lemma is an expression of an idea that can be executed by a machine.
 
 ---
 
-## 🧩 Синтаксис
+## ⚖️ Core Principles of LemmaCode
 
-Логическое выражение:
+### 1. **Minimum Form, Maximum Meaning**
+LemmaCode strives for token efficiency:
+one token = one semantic operation.
+Syntactic redundancy is replaced with semantic density.
+
+### 2. **Machine and Human Comprehensibility**
+Code reads like a sentence, not an instruction.
+Every operation is clear to both AI and humans without unnecessary parsing layers.
+
+### 3. **Bidirectional Translation**
+LemmaCode can be:
+- compiled to machine bytecode,
+- translated to human languages (JS, Python, Rust),
+- interpreted by LLM directly.
+
+### 4. **Semantic Reversibility**
+Any construction can be restored from a lemma without loss of meaning, provided syntax normalization (uniform comments, explicit context markers).
+This enables bidirectional interaction: **code ↔ reasoning**.
+
+### 5. **Token and Energy Economy**
+Every instruction in LemmaCode expresses maximum logic.
+Fewer tokens → lower costs for storage, training, and inference.
+
+### 6. **Logic as Flow**
+LemmaCode thinks in terms of **reasoning flows (lemma flow)**,
+not linear sequences of lines.
+This makes the language closer to neural network thinking than human syntax.
+
+---
+
+## 🧩 Syntax
+
+Logical expression:
 ```lmc
 if x>5: y=x*2 else y=0
 ```
-что в LemmaCode-семантике выражает:
-> “Если x больше пяти, то y удваивается, иначе обнуляется.”
+which in LemmaCode semantics expresses:
+> "If x is greater than five, then y doubles, otherwise it becomes zero."
 
 ---
 
-## 🧮 Семантическая модель
+## 🧮 Semantic Model
 
-LemmaCode базируется на трёх уровнях смыслов:
+LemmaCode is based on three levels of meaning:
 
-| Уровень | Назначение | Пример |
-|----------|-------------|--------|
-| **Лемма** | элементарная мысль / действие | `x>5` |
-| **Связка** | отношение между леммами | `if … then … else …` |
-| **Поток (lemmaflow)** | совокупность рассуждений / программа | `A→B→C` |
+| Level | Purpose | Example |
+|-------|---------|---------|
+| **Lemma** | elementary thought / action | `x>5` |
+| **Connector** | relationship between lemmas | `if … then … else …` |
+| **Flow (lemmaflow)** | set of reasoning / program | `A→B→C` |
 
-В отличие от классических языков, где код — это последовательность инструкций,
-в LemmaCode код — это **граф смыслов**, выполняемый как поток рассуждений.
+Unlike classical languages, where code is a sequence of instructions,
+in LemmaCode code is a **graph of meanings**, executed as a reasoning flow.
 
 ---
 
-## 🤖 Зачем LemmaCode нужен LLM?
+## 🤖 Why LLMs Need LemmaCode
 
-### Проблема: Токенная неэффективность современных языков
+### Problem: Token Inefficiency of Modern Languages
 
-Современные языки программирования созданы для людей, но **LLM работают с токенами**.
-Каждый лишний символ, пробел или скобка увеличивает стоимость вычислений.
+Modern programming languages are created for humans, but **LLMs work with tokens**.
+Every extra character, space, or bracket increases computation costs.
 
-**Пример проблемы:**
+**Problem example:**
 ```javascript
-// JavaScript: 47 токенов
+// JavaScript: 47 tokens
 const result = users.filter(user => user.active).map(user => user.name);
 
-// LemmaCode: 12 токенов
+// LemmaCode: 12 tokens
 result=users→filter(u→u.active)→map(u→u.name)
 ```
 
-**Экономия: 74% токенов!**
+**Savings: 74% tokens!**
 
-### Решение: Семантическая плотность
+### Solution: Semantic Density
 
-LemmaCode проектировался с учётом **токенной экономики**:
+LemmaCode was designed with **token economics** in mind:
 
-| Аспект | Традиционные языки | LemmaCode | Экономия |
-|--------|-------------------|-----------|----------|
-| **Синтаксис** | `function`, `const`, `let`, `var` | `fn`, `=` | 60-80% |
-| **Операторы** | `=>`, `()`, `{}`, `[]` | `→`, `[]`, `{}` | 40-50% |
-| **Контекст** | `namespace`, `scope`, `this` | `@[...]` | 70-85% |
-| **Условия** | `if-else`, `switch-case` | `?`, `→` | 50-70% |
+| Aspect | Traditional Languages | LemmaCode | Savings |
+|--------|----------------------|-----------|---------|
+| **Syntax** | `function`, `const`, `let`, `var` | `fn`, `=` | 60-80% |
+| **Operators** | `=>`, `()`, `{}`, `[]` | `→`, `[]`, `{}` | 40-50% |
+| **Context** | `namespace`, `scope`, `this` | `@[...]` | 70-85% |
+| **Conditions** | `if-else`, `switch-case` | `?`, `→` | 50-70% |
 
-### Преимущества для LLM
+### Benefits for LLMs
 
-#### 1. **Экономичность вычислений**
-- **Меньше токенов** → меньше затрат на инференс
-- **Компактный контекст** → больше логики в одном запросе
-- **Семантическая плотность** → меньше итераций для понимания
+#### 1. **Computational Economy**
+- **Fewer tokens** → lower inference costs
+- **Compact context** → more logic in one request
+- **Semantic density** → fewer iterations for understanding
 
-#### 2. **Повышение производительности**
-- **Быстрее парсинг** → меньше времени на обработку
-- **Эффективнее reasoning** → больше логики за меньшее время
-- **Меньше ошибок** → меньше итераций отладки
+#### 2. **Performance Improvement**
+- **Faster parsing** → less processing time
+- **More efficient reasoning** → more logic in less time
+- **Fewer errors** → fewer debugging iterations
 
-#### 3. **Универсальность взаимодействия**
-- **Единый язык** для всех LLM (не нужно изучать Python, JS, Rust)
-- **Семантическая обратимость** → код ↔ рассуждение
-- **Прямая интерпретация** → LLM понимает без трансляции
+#### 3. **Interaction Universality**
+- **Single language** for all LLMs (no need to learn Python, JS, Rust)
+- **Semantic reversibility** → code ↔ reasoning
+- **Direct interpretation** → LLM understands without translation
 
-### Реальные метрики эффективности
+### Real Efficiency Metrics
 
 ```
-Задача: Обработка 1000 записей пользователей
+Task: Processing 1000 user records
 
-Python (традиционный):
-- Токенов: ~2,400
-- Время reasoning: 1.2s
-- Стоимость: $0.008
+Python (traditional):
+- Tokens: ~2,400
+- Reasoning time: 1.2s
+- Cost: $0.008
 
 LemmaCode:
-- Токенов: ~320
-- Время reasoning: 0.3s
-- Стоимость: $0.001
+- Tokens: ~320
+- Reasoning time: 0.3s
+- Cost: $0.001
 
-Экономия: 87% токенов, 75% времени, 87% стоимости
+Savings: 87% tokens, 75% time, 87% cost
 ```
 
-### Будущее: LLM-нативная разработка
+### Future: LLM-Native Development
 
-LemmaCode — это **первый язык, созданный для ИИ**:
+LemmaCode is the **first language created for AI**:
 
-- **Машинное мышление**: Синтаксис близок к нейронным сетям
-- **Семантическая обратимость**: Код можно восстановить из смысла
-- **Токен-оптимизация**: Каждый символ несёт максимум информации
-- **Универсальная совместимость**: Работает с любыми LLM
+- **Machine thinking**: Syntax is close to neural networks
+- **Semantic reversibility**: Code can be restored from meaning
+- **Token optimization**: Every symbol carries maximum information
+- **Universal compatibility**: Works with any LLM
 
-> **LemmaCode — это не просто язык программирования.**
-> **Это язык, на котором ИИ может думать эффективно.**
-
----
-
-## 💰 Экономический и вычислительный контекст
-
-| Метрика | Традиционные языки | LemmaCode |
-|----------|--------------------|-------------|
-| Токенов на 1КБ логики | 120–150 | 10–20 |
-| Стоимость инференса LLM | 1× | 0.1×–0.05× |
-| Эффективность контекста | 1× | 10×–20× |
-| Время reasoning | 1× | 0.3×–0.5× |
-
-LemmaCode позволяет LLM мыслить **компактно и экономично**,
-перенося большую часть логики в смысловой уровень, а не текстовый.
+> **LemmaCode is not just a programming language.**
+> **It's the language on which AI can think efficiently.**
 
 ---
 
-## 🔭 Перспектива и миссия
+## 💰 Economic and Computational Context
 
-- Создать **универсальный язык рассуждений**, понятный ИИ и человеку.
-- Свести взаимодействие между агентами к смысловой форме (не JSON, а LemmaCode).
-- Сформировать основу для **машинной философии программирования**,
-  где код — не просто алгоритм, а структура мысли.
+| Metric | Traditional Languages | LemmaCode |
+|--------|----------------------|-----------|
+| Tokens per 1KB logic | 120–150 | 10–20 |
+| LLM inference cost | 1× | 0.1×–0.05× |
+| Context efficiency | 1× | 10×–20× |
+| Reasoning time | 1× | 0.3×–0.5× |
 
-### Универсальность для экосистемы ИИ
-
-**Межмодельное взаимодействие:**
-- GPT-4 ↔ Claude ↔ Gemini общаются на LemmaCode
-- Нет необходимости в переводе между языками программирования
-- Семантическая совместимость между разными LLM
-
-**Экономическая эффективность:**
-- Снижение затрат на обучение моделей (меньше токенов)
-- Ускорение инференса (компактный синтаксис)
-- Масштабируемость (эффективное использование контекста)
-
-**Будущее разработки:**
-- LLM как основные разработчики
-- Человек задаёт требования, ИИ пишет LemmaCode
-- Автоматическая оптимизация и рефакторинг кода
+LemmaCode allows LLMs to think **compactly and economically**,
+moving most logic to the semantic level, not textual.
 
 ---
 
-## 📜 Манифест LemmaCode
+## 🔭 Vision and Mission
 
-> Мы больше не пишем программы. Мы выражаем мысли.
-> Мы больше не компилируем инструкции. Мы транслируем смыслы.
-> Мы больше не обучаем машины понимать текст —
-> мы создаём язык, на котором они могут **думать**.
+- Create a **universal reasoning language** understandable by both AI and humans.
+- Reduce agent interaction to semantic form (not JSON, but LemmaCode).
+- Establish the foundation for **machine programming philosophy**,
+  where code is not just an algorithm, but a structure of thought.
 
-> **LemmaCode** — это не просто язык программирования.
-> Это первый шаг к коду, который мыслит.
+### Universality for AI Ecosystem
+
+**Inter-model Interaction:**
+- GPT-4 ↔ Claude ↔ Gemini communicate in LemmaCode
+- No need for translation between programming languages
+- Semantic compatibility between different LLMs
+
+**Economic Efficiency:**
+- Reduced model training costs (fewer tokens)
+- Faster inference (compact syntax)
+- Scalability (efficient context usage)
+
+**Future Development:**
+- LLMs as primary developers
+- Humans specify requirements, AI writes LemmaCode
+- Automatic code optimization and refactoring
 
 ---
 
-## 🧱 Архитектура экосистемы
+## 📜 LemmaCode Manifesto
+
+> We no longer write programs. We express thoughts.
+> We no longer compile instructions. We translate meanings.
+> We no longer teach machines to understand text —
+> we create a language on which they can **think**.
+
+> **LemmaCode** is not just a programming language.
+> It's the first step toward code that thinks.
+
+---
+
+## 🧱 Ecosystem Architecture
 
 ```
 LLM ⇄ LemmaCode ⇄ LemmaVM ⇄ System APIs
@@ -218,171 +218,171 @@ LLM ⇄ LemmaCode ⇄ LemmaVM ⇄ System APIs
 
 ---
 
-## ⚙️ Техническое резюме
+## ⚙️ Technical Summary
 
-| Элемент | Назначение |
-|----------|-------------|
-| **.lmc / .lem** | расширения файлов |
-| **LemmaVM** | виртуальная машина исполнения лемм |
-| **LemmaFlow** | формат потоков рассуждений |
-| **LemmaTranspiler** | двусторонний транслятор между LemmaCode и другими языками |
-| **LemmaCore** | библиотека базовых смысловых операций |
+| Element | Purpose |
+|---------|---------|
+| **.lmc / .lem** | file extensions |
+| **LemmaVM** | virtual machine for lemma execution |
+| **LemmaFlow** | reasoning flow format |
+| **LemmaTranspiler** | bidirectional translator between LemmaCode and other languages |
+| **LemmaCore** | library of basic semantic operations |
 
 ---
 
-## ✨ Заключение
+## ✨ Conclusion
 
-LemmaCode — язык не только для машин, но и **для мышления**.
-Он объединяет вычисление и понимание, код и идею, токен и смысл.
-Его цель — **дать ИИ родной язык**, на котором можно размышлять, действовать и учиться.
+LemmaCode is a language not only for machines, but **for thinking**.
+It unites computation and understanding, code and idea, token and meaning.
+Its goal is to **give AI a native language** for reasoning, acting, and learning.
 
-> “LemmaCode — язык, где смысл — это код.”
+> "LemmaCode — the language where meaning is code."
 
 
 # 📘 LemmaCode Syntax and Principles Reference
 
-## 🧩 Введение
+## 🧩 Introduction
 
-**LemmaCode** — язык смыслового программирования, где каждая конструкция выражает **единицу смысла (лемму)**.
-Язык создан для эффективного взаимодействия **ИИ, человека и машин**, совмещая логическую ясность, минимализм и токен-экономичность.
-
----
-
-## 🧠 1. Основные концепции
-
-| Термин | Определение | Пример |
-|--------|--------------|--------|
-| **Лемма** | минимальная единица смысла или операции | `x>5`, `y=x*2` |
-| **Связка** | логическая связь между леммами | `if`, `when`, `then`, `else` |
-| **Поток (Flow)** | последовательность лемм, формирующая рассуждение или программу | `A→B→C` |
-| **Контекст** | область действия лемм (локальная, глобальная, нейронная) | `@[...]` |
-| **Сигнатура** | описание структуры леммы или функции | `fn(a,b): a+b` |
+**LemmaCode** is a semantic programming language where every construct expresses a **unit of meaning (lemma)**.
+The language is created for efficient interaction between **AI, humans, and machines**, combining logical clarity, minimalism, and token economy.
 
 ---
 
-## ⚙️ 2. Базовый синтаксис
+## 🧠 1. Core Concepts
 
-LemmaCode использует минимальную пунктуацию и предельно компактную структуру.
+| Term | Definition | Example |
+|------|------------|---------|
+| **Lemma** | minimal unit of meaning or operation | `x>5`, `y=x*2` |
+| **Connector** | logical relationship between lemmas | `if`, `when`, `then`, `else` |
+| **Flow** | sequence of lemmas forming reasoning or program | `A→B→C` |
+| **Context** | scope of lemmas (local, global, neural) | `@[...]` |
+| **Signature** | description of lemma or function structure | `fn(a,b): a+b` |
 
-### Комментарии
+---
+
+## ⚙️ 2. Basic Syntax
+
+LemmaCode uses minimal punctuation and extremely compact structure.
+
+### Comments
 ```lmc
-# Это комментарий
-// Альтернативная форма
+# This is a comment
+// Alternative form
 ```
 
-### Присваивание
+### Assignment
 ```lmc
 x=10
 y=x*2
 ```
 
-### Выражения
+### Expressions
 ```lmc
 y=(x+5)*2
 z=sqrt(y)
 ```
 
-### Условия
+### Conditions
 ```lmc
 if x>5: y=x*2 else y=0
 ```
-Альтернативная форма:
+Alternative form:
 ```lmc
 y=x>5?x*2:0
 ```
 
-### Цепочки рассуждений (Flows)
+### Reasoning Chains (Flows)
 ```lmc
 input→validate→process→output
 ```
-или с аргументами:
+or with arguments:
 ```lmc
 load("data.json")→filter(active)→map(x→x.id)→save("ids.txt")
 ```
 
 ---
 
-## 🔤 3. Типы данных
+## 🔤 3. Data Types
 
-| Тип | Обозначение | Пример |
-|------|--------------|--------|
-| **Число** | `int`, `float` | `x=3.14` |
-| **Строка** | `str` (в `"..."` или `'...'`) | `name="AI"` |
-| **Булево** | `bool` (`true`, `false`) | `ok=true` |
-| **Список** | `[]` | `a=[1,2,3]` |
-| **Объект** | `{}` | `u={id:1, name:"Bob"}` |
-| **Поток** | `→` | `A→B→C` |
-| **Функция (лемма-функция)** | `fn` | `fn(x): x*2` |
+| Type | Notation | Example |
+|------|----------|---------|
+| **Number** | `int`, `float` | `x=3.14` |
+| **String** | `str` (in `"..."` or `'...'`) | `name="AI"` |
+| **Boolean** | `bool` (`true`, `false`) | `ok=true` |
+| **List** | `[]` | `a=[1,2,3]` |
+| **Object** | `{}` | `u={id:1, name:"Bob"}` |
+| **Flow** | `→` | `A→B→C` |
+| **Function (lemma-function)** | `fn` | `fn(x): x*2` |
 
 ---
 
-## 🧩 4. Функции и выражения
+## 🧩 4. Functions and Expressions
 
-### Определение функции
+### Function Definition
 ```lmc
 fn add(a,b): a+b
 ```
 
-### Вызов функции
+### Function Call
 ```lmc
 add(2,3)
 ```
 
-### Анонимные функции
+### Anonymous Functions
 ```lmc
 map(x→x*2)
 ```
 
-### Возврат значения
+### Return Value
 ```lmc
 fn inc(x): x+1
 ```
 
-### Вложенные леммы
+### Nested Lemmas
 ```lmc
 if x>5: x*2 else 0
 ```
 
 ---
 
-## 🔄 5. Управление потоком рассуждений
+## 🔄 5. Reasoning Flow Control
 
-### Условные связи
+### Conditional Links
 ```lmc
 x>0?do("positive"):do("negative")
 ```
 
-### Цепочки действий
+### Action Chains
 ```lmc
 load("file")→parse→validate→save("ok.json")
 ```
 
-### Поток с фильтром
+### Filtered Flow
 ```lmc
 data→filter(x>0)→sum
 ```
 
-### Разветвление
+### Branching
 ```lmc
 user.auth?show("Welcome"):redirect("/login")
 ```
 
 ---
 
-## 🧱 6. Структуры данных
+## 🧱 6. Data Structures
 
-### Списки и итерации
+### Lists and Iterations
 ```lmc
 for i in [1,2,3]:log(i)
 ```
 
-### Объекты и поля
+### Objects and Fields
 ```lmc
 user={id:1,name:"Bob"}
 log(user.name)
 ```
 
-### Маппинг и редукция
+### Mapping and Reduction
 ```lmc
 nums=[1,2,3,4]
 nums→map(x→x*2)→sum
@@ -390,9 +390,9 @@ nums→map(x→x*2)→sum
 
 ---
 
-## 🧩 7. Контексты и области
+## 🧩 7. Contexts and Scopes
 
-### Определение контекста
+### Context Definition
 ```lmc
 @[session] [
   user="Bob"
@@ -400,18 +400,18 @@ nums→map(x→x*2)→sum
 ]
 ```
 
-### Использование контекста
+### Context Usage
 ```lmc
 @[session].user
 ```
 
-### Компактные контексты
+### Compact Contexts
 ```lmc
 @[session][user="Bob",active=true]
 @[app][theme="dark",lang="ru"]
 ```
 
-### Вложенные контексты
+### Nested Contexts
 ```lmc
 @[app] [
   @[ui] [
@@ -422,49 +422,49 @@ nums→map(x→x*2)→sum
 
 ---
 
-## 🧠 8. Макролеммы и расширения
+## 🧠 8. Macro-lemmas and Extensions
 
-LemmaCode поддерживает **макролеммы** — обобщённые формы смысловых конструкций.
+LemmaCode supports **macro-lemmas** — generalized forms of semantic constructs.
 
 ```lmc
 macro rep(n,act): for i in [1..n]:act
 rep(3,log("Hi"))
 ```
 
-Или в короткой форме:
+Or in short form:
 ```lmc
 rep(3,log("Hi"))
 ```
 
 ---
 
-## 💬 9. Правила читаемости
+## 💬 9. Readability Rules
 
-1. Каждая строка = отдельная мысль.
-2. Символы `→`, `:` и `?` — несут смысл, не украшение.
-3. Не более 3 вложенных уровней на лемму.
-4. Избегать избыточных скобок — приоритет логический, не синтаксический.
-5. Максимальная длина леммы — 120 символов (рекомендуется).
-
----
-
-## 🧩 10. Семантические соглашения
-
-| Конструкция | Значение | Аналог |
-|--------------|-----------|--------|
-| `A→B` | результат A передаётся в B | pipe / chain |
-| `?` | условная связка | if / ternary |
-| `:` | связывает контекст или условие | scope / then |
-| `@` | область контекста | namespace |
-| `fn` | определение леммы-функции | function |
-| `macro` | обобщённая лемма | macro / template |
-| `[]` | массив | array |
-| `@[...]` | контекст | block / scope |
-| `{}` | структура / объект | dict / struct |
+1. Each line = separate thought.
+2. Symbols `→`, `:` and `?` carry meaning, not decoration.
+3. No more than 3 nested levels per lemma.
+4. Avoid redundant brackets — priority is logical, not syntactic.
+5. Maximum lemma length — 120 characters (recommended).
 
 ---
 
-## ⚙️ 11. Пример программы целиком
+## 🧩 10. Semantic Conventions
+
+| Construct | Meaning | Analogue |
+|-----------|---------|----------|
+| `A→B` | result A is passed to B | pipe / chain |
+| `?` | conditional connector | if / ternary |
+| `:` | connects context or condition | scope / then |
+| `@` | context scope | namespace |
+| `fn` | lemma-function definition | function |
+| `macro` | generalized lemma | macro / template |
+| `[]` | array | array |
+| `@[...]` | context | block / scope |
+| `{}` | structure / object | dict / struct |
+
+---
+
+## ⚙️ 11. Complete Program Example
 
 ```lmc
 @[app] [
@@ -475,7 +475,7 @@ rep(3,log("Hi"))
 ]
 ```
 
-Транслируется в JS как:
+Translated to JS as:
 
 ```js
 const users = load("users.json");
@@ -486,60 +486,60 @@ save("active.json", stats);
 
 ---
 
-## 🛠️ 12. Практические примеры
+## 🛠️ 12. Practical Examples
 
-### Сортировка данных
+### Data Sorting
 ```lmc
-# Сортировка чисел
+# Number sorting
 nums=[3,1,4,1,5]
 sorted=nums→sort
-# Результат: [1,1,3,4,5]
+# Result: [1,1,3,4,5]
 
-# Сортировка объектов по полю
+# Object sorting by field
 users=[{name:"Bob",age:25},{name:"Alice",age:30}]
 sorted=users→sort(u→u.age)
-# Результат: [{name:"Bob",age:25},{name:"Alice",age:30}]
+# Result: [{name:"Bob",age:25},{name:"Alice",age:30}]
 
-# Обратная сортировка
+# Reverse sorting
 nums→sort(desc)
 ```
 
-### Фильтрация и поиск
+### Filtering and Search
 ```lmc
-# Фильтрация по условию
+# Conditional filtering
 numbers=[1,2,3,4,5,6,7,8,9,10]
 evens=numbers→filter(n→n%2==0)
-# Результат: [2,4,6,8,10]
+# Result: [2,4,6,8,10]
 
-# Поиск элементов
+# Element search
 users=[{id:1,name:"Bob"},{id:2,name:"Alice"}]
 user=users→find(u→u.id==2)
-# Результат: {id:2,name:"Alice"}
+# Result: {id:2,name:"Alice"}
 
-# Проверка существования
+# Existence check
 hasAdmin=users→some(u→u.role=="admin")
 ```
 
-### Обработка данных
+### Data Processing
 ```lmc
-# Группировка
+# Grouping
 orders=[{user:"Bob",amount:100},{user:"Alice",amount:200}]
 groups=orders→group(o→o.user)
-# Результат: {Bob:[{user:"Bob",amount:100}], Alice:[{user:"Alice",amount:200}]}
+# Result: {Bob:[{user:"Bob",amount:100}], Alice:[{user:"Alice",amount:200}]}
 
-# Агрегация
+# Aggregation
 total=orders→sum(o→o.amount)
 avg=orders→avg(o→o.amount)
 count=orders→len
 
-# Трансформация
+# Transformation
 names=users→map(u→u.name)
 ages=users→map(u→u.age)
 ```
 
-### Алгоритмы
+### Algorithms
 ```lmc
-# Быстрая сортировка
+# Quick sort
 fn quicksort(arr):
   arr.len<=1?arr:(
     pivot=arr[0]
@@ -548,53 +548,53 @@ fn quicksort(arr):
     quicksort(left)++[pivot]++quicksort(right)
   )
 
-# Поиск максимума
+# Maximum search
 fn max(arr): arr→reduce((a,b)→a>b?a:b)
 
-# Факториал
+# Factorial
 fn fact(n): n<=1?1:n*fact(n-1)
 ```
 
-### Работа с файлами
+### File Operations
 ```lmc
-# Чтение и обработка
+# Reading and processing
 data=load("data.json")→parse
 processed=data→filter(x→x.active)→map(x→x.id)
 save("output.json", processed)
 
-# Потоковая обработка
+# Stream processing
 load("input.txt")→split("\n")→filter(line→line.len>0)→map(line→line.trim)→save("clean.txt")
 ```
 
-### Асинхронные операции
+### Asynchronous Operations
 ```lmc
-# Параллельная обработка
+# Parallel processing
 urls=["url1","url2","url3"]
 results=urls→map(url→fetch(url))→await
-# Результат: [response1, response2, response3]
+# Result: [response1, response2, response3]
 
-# Последовательные запросы
+# Sequential requests
 data=await(fetch("api/data")→json)
 processed=await(data→process→save("result.json"))
 ```
 
-### Обработка ошибок
+### Error Handling
 ```lmc
-# Безопасное выполнение
+# Safe execution
 result=try(riskyOperation())?result:defaultValue
 
-# Валидация
+# Validation
 valid=data→validate(schema)?data:throw("Invalid data")
 
-# Обработка исключений
+# Exception handling
 result=try(operation())?result:handle(error)
 ```
 
 ---
 
-## 🧱 13. Расширяемость и интеграция
+## 🧱 13. Extensibility and Integration
 
-LemmaCode легко транслируется в и из других языков:
+LemmaCode easily translates to and from other languages:
 - `LemmaCode ⇄ JS`
 - `LemmaCode ⇄ Python`
 - `LemmaCode ⇄ JSON-L`
@@ -602,22 +602,22 @@ LemmaCode легко транслируется в и из других язык
 
 ---
 
-## 🔮 14. Принципы дизайна языка
+## 🔮 14. Language Design Principles
 
-| Принцип | Описание |
-|----------|-----------|
-| **Semantic Minimalism** | каждая единица кода несёт смысл, не форму |
-| **Bidirectional Reasoning** | код ↔ рассуждение взаимопрозрачны |
-| **Composable Logic** | все конструкции могут объединяться в потоки |
-| **Transparent Context** | данные и окружение не скрыты — они часть смысла |
-| **Energy Awareness** | язык проектируется с учётом энергоэффективности reasoning |
+| Principle | Description |
+|-----------|-------------|
+| **Semantic Minimalism** | every code unit carries meaning, not form |
+| **Bidirectional Reasoning** | code ↔ reasoning are mutually transparent |
+| **Composable Logic** | all constructs can combine into flows |
+| **Transparent Context** | data and environment are not hidden — they are part of meaning |
+| **Energy Awareness** | language is designed with reasoning energy efficiency in mind |
 
 ---
 
-## 🧭 Заключение
+## 🧭 Conclusion
 
-LemmaCode — это не просто новый синтаксис, а **новая парадигма смыслового программирования**.
-Он объединяет вычисление и мышление, оптимизируя рассуждение на уровне токенов.
-Каждая строка в LemmaCode — это **лемма**, каждый файл — **поток мысли**.
+LemmaCode is not just a new syntax, but a **new paradigm of semantic programming**.
+It unites computation and thinking, optimizing reasoning at the token level.
+Every line in LemmaCode is a **lemma**, every file is a **flow of thought**.
 
-> “LemmaCode — язык, где мысль исполняется.”
+> "LemmaCode — the language where thought is executed."
